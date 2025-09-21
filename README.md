@@ -21,3 +21,4 @@ TailwindCSS<br/>
 <img src='https://github.com/mersad98/gymate/assets/141646504/0f7e37b0-58ca-4065-9dcd-6b00b19b0104'
 </div>
 # gym-website
+# gym-website
