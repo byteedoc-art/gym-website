@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-const linkStyles = "hover:text-red focus:text-red focus";
+const linkStyles = "hover:text-primary focus:text-primary focus";
 // ring-offset-gray-600
 
 function NavLinks({ onToggleNav, styles }) {

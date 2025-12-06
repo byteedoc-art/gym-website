@@ -42,7 +42,7 @@ export default {
     colors: {
       transparent: "transparent",
       white: "#ffffff",
-      red: "#ff0336",
+      red: "#22C5CD",
       gray: {
         50: "#efefef",
         100: "#dedede",
@@ -55,7 +55,7 @@ export default {
         450: "#3f3f3f",
         500: "#323232",
         550: "#2b2b2b",
-        600: "#000000",
+        600: "#0B2F42",
       },
     },
     container: {

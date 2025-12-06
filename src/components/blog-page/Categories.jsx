@@ -1,11 +1,11 @@
-const btnStyles = `self-start font-medium transition-all hover:text-red`;
+const btnStyles = `self-start font-medium transition-all hover:text-primary`;
 
 function Categories() {
   return (
     <div className="flex flex-col gap-4 bg-gray-50 p-6">
       <h3
         className="relative pb-2 text-xl font-bold 
-before:absolute before:bottom-0 before:h-1 before:w-16 before:bg-red"
+before:absolute before:bottom-0 before:h-1 before:w-16 before:bg-primary"
       >
         Categories
       </h3>

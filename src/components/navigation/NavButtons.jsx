@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { FaBars, FaRegUser, FaChartBar, FaPlus } from "react-icons/fa6";
 
-const btnStyles = `hover:text-red text-white transition-colors duration-300 focus`;
+const btnStyles = `hover:text-primary text-white transition-colors duration-300 focus`;
 
 function NavButtons({ onToggleNav, onToggleSidebar }) {
   return (
@@ -20,7 +20,7 @@ function NavButtons({ onToggleNav, onToggleSidebar }) {
           to="/contact"
           className="mr-2 flex items-center justify-between gap-2 text-sm font-bold uppercase text-white outline-none"
         >
-          <FaPlus className="h-8 w-8 rounded-sm bg-red p-2 text-white transition-transform duration-1000 hover:rotate-[360deg]" />
+          <FaPlus className="h-8 w-8 rounded-sm bg-primary p-2 text-white transition-transform duration-1000 hover:rotate-[360deg]" />
           Join class now
         </Link>
       </div>

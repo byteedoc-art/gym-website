@@ -21,9 +21,8 @@ import img6 from "../../images/sidebar/6.webp";
 function Sidebar({ isSidebarOpen, handleToggleSidebar }) {
   return (
     <aside
-      className={`fixed bottom-0 left-0 top-0 z-50 flex w-3/4 flex-col gap-12 overflow-y-scroll bg-white px-9 py-7 shadow-2xl transition-all duration-300 ${
-        isSidebarOpen ? "translate-x-[0%]" : "translate-x-[-100%]"
-      }`}
+      className={`fixed bottom-0 left-0 top-0 z-50 flex w-3/4 flex-col gap-12 overflow-y-scroll bg-white px-9 py-7 shadow-2xl transition-all duration-300 ${isSidebarOpen ? "translate-x-[0%]" : "translate-x-[-100%]"
+        }`}
     >
       <header>
         <Logo size="w-32" type="black" />
@@ -78,35 +77,35 @@ function Sidebar({ isSidebarOpen, handleToggleSidebar }) {
         <div className="flex flex-col items-start gap-2">
           <Link
             to="/"
-            className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-red"
+            className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-primary"
           >
-            <FaLocationDot className="text-red" />
+            <FaLocationDot className="text-primary" />
             7th Golestan St, Pasdaran St, Tehran
           </Link>
           <Link
             to="tel:+982122542971"
-            className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-red"
+            className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-primary"
           >
-            <FaPhone className="text-red" /> (+98-21) 22542971
+            <FaPhone className="text-primary" /> (+98-21) 22542971
           </Link>
           <Link
             to="mailto:example@gymate.com"
-            className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-red"
+            className="focus flex items-center gap-2 font-medium text-gray-400 transition-colors duration-300 hover:text-primary"
           >
-            <FaEnvelope className="text-red" /> example@gymate.com
+            <FaEnvelope className="text-primary" /> example@gymate.com
           </Link>
         </div>
       </section>
       <section className="space-y-4">
         <h2 className="text-xl font-bold">Follow Us</h2>
         <div className="flex gap-3">
-          <Link className="rounded-full bg-red p-3 text-white">
+          <Link className="rounded-full bg-primary p-3 text-white">
             <FaFacebookF className="h-auto w-6" />
           </Link>
-          <Link className="rounded-full bg-red p-3 text-white">
+          <Link className="rounded-full bg-primary p-3 text-white">
             <FaXTwitter className="h-auto w-6" />
           </Link>
-          <Link className="rounded-full bg-red p-3 text-white">
+          <Link className="rounded-full bg-primary p-3 text-white">
             <FaInstagram className="h-auto w-6" />
           </Link>
         </div>
